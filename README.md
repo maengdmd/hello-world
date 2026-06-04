@@ -2,7 +2,7 @@
 
 A simple hello world project.
 
-## Instalation
+## Installation
 
 Clone the repo and run the script:
 
@@ -12,6 +12,6 @@ cd hello-world
 python hello.py
 ```
 
-## Useage
+## Usage
 
 Run `python hello.py` to print a greeting to the console.
